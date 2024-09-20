@@ -1,0 +1,377 @@
+.navbar-brand {
+    color: #81c408;
+    font-size: 30px;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+#two {
+    background-color: #faf8f2;
+    padding: 60px;
+    margin-bottom: 150px;
+}
+
+.two-para {
+    font-size: 24px;
+    color: #ffb524;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.two-heading {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    color: #81c408;
+    font-size: 50px;
+    font-weight: bolder;
+    margin-bottom: 40px;
+}
+
+.three-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+
+.card {
+    width: 15rem;
+    background-color: #f4f6f8;
+    border-radius: 15px;
+    border: transparent;
+    margin-bottom: 80px;
+    box-shadow: 0 0px 4px rgba(0, 0, 0, 0.7) !important;
+}
+
+.three-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.three-heading {
+    margin: 0px 0px 8px;
+    font-size: 20px;
+    color: #45595B;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+}
+
+.card-para {
+    color: #747D88;
+    font-family: "Open Sans", sans-serif;
+}
+
+
+
+.search-box {
+    display: flex;
+    /* Align input and button in a row */
+    align-items: center;
+    width: 300px;
+    border: 2px solid #ddd;
+    /* Border around the entire search box */
+    border-radius: 10px;
+    /* Rounded corners for the whole box */
+    overflow: hidden;
+    /* Ensure the button and input fit within the border */
+}
+
+.search-input {
+    flex: 1;
+    /* Input takes up all available space */
+    padding: 10px;
+    border: none;
+    /* Remove internal border to make the input fit well */
+    border-radius: 10px 0 0 10px;
+    /* Rounded corners on the left side */
+    font-size: 16px;
+    outline: none;
+}
+
+.submit-button {
+    padding: 10px 20px;
+    background-color: #28a745;
+    /* Green background */
+    color: white;
+    border: none;
+    border-radius: 0 10px 10px 0;
+    /* Rounded corners on the right side */
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+    background-color: #218838;
+    /* Darker green on hover */
+}
+
+.submit-button:active {
+    background-color: #1e7e34;
+    /* Even darker green when clicked */
+}
+
+
+
+#four {
+    /* background-color: #fefee6; */
+    background-color: #faf8f2;
+    border-bottom: 2px solid silver;
+}
+
+
+
+
+
+/* Basic reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Style for buttons */
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 8px;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    background-color: #dee2e6;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.button:hover {
+    background-color: orange;
+    color: rgb(220, 220, 220);
+}
+
+
+.four-buttons {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 58px;
+}
+
+.four-fruit-name {
+    font-weight: bold;
+    color: #45594B;
+    margin: 4px 0px 10px;
+    font-size: 22px;
+    font-family: "Raleway", sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.four-price {
+    font-size: 20px;
+    font-family: "Open Sans", sans-serif;
+    color: #45594B;
+    font-weight: bold;
+}
+
+.four-para {
+    color: silver;
+}
+
+.four-headeing {
+    font-family: "Open Sans", sans-serif;
+    color: #81c408;
+    text-align: center;
+    margin: 0px 0px 20px 0px;
+    padding-top: 20px;
+    font-weight: bolder;
+    font-size: 60px;
+}
+
+
+
+
+
+
+
+/* vegetables */
+
+/* General card styling */
+/* General card styling */
+/* General card styling */
+/* General card styling */
+
+#five {
+    padding: 50px 2px 35px 2px;
+}
+
+.card-vege {
+    width: 18rem;
+    /* height: 400px; */
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    /* Added transform for zoom effect */
+    border: 1px solid #ddd;
+}
+
+/* Hover effect for zoom and shadow */
+.card-vege:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    transform: scale(1.05);
+    /* Slight zoom on hover */
+}
+
+/* Upper part with image occupying 65% of the card */
+.card-vege-upper {
+    height: 65%;
+    background-color: #f5f5f5;
+}
+
+.card-vege-upper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Lower part (orange) occupying 35% of the card */
+.card-vege-lower {
+    height: 35%;
+    background-color: orange;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Discount box styling - half in upper, half in lower part */
+.discount-box {
+    position: absolute;
+    top: 55%;
+    /* Adjusted to make it overlap both sections */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* Center the discount box */
+    background-color: red;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    /* Ensure it's above both sections */
+}
+
+#six {
+    background-color: #ffb524;
+    padding: 60px 10px 10px 10px;
+    margin: 25px 0px 40px 0px;
+
+}
+
+.six-left-head {
+
+    font-size: 64px;
+    color: #ffffff;
+    font-family: "Raleway", sans-serif;
+}
+
+
+.six-left-para {
+    font-size: 44px;
+}
+
+.six-right-pic {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* six-b */
+
+/* body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+} */
+
+#six-b {
+    margin: 25px 0px 50px 0px;
+}
+
+
+.card-six {
+    display: flex;
+    width: 18rem;
+    height: 12rem;
+    border-radius: 10px;
+    border: 1.5px solid orange;
+    overflow: hidden;
+    background-color: white;
+    transition: box-shadow 0.3s ease;
+}
+
+.card-six:hover {
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.card-six .six-text-content,
+.card-six .image-content {
+    width: 50%;
+    padding: 20px;
+}
+
+.six-text-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 40px;
+}
+
+.six-text-content h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.six-text-content p {
+    font-size: 15px;
+    color: rgb(175, 175, 175);
+    
+}
+
+.image-content {
+    background: url('./grapes-1.jpg') no-repeat center center;
+    background-size: cover;
+    /* width: 100%; */
+}
+
+#eight{
+    background-color: #45595b;
+}
+
+.eight-one{
+    color: white;
+    margin: 30px 0px 20px 0px;
+}
+
+
+#eight-b {
+    background-color: #f7f6f2;
+}
+
+#eight-b{
+    padding: 80px 0px;
+}
+
+.eight-b-images img{
+    border-radius: 8px;
+}
