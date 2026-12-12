@@ -2,78 +2,299 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fruits</title>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
-    </style>
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="./css/bootstrap.min.css">
-    <link rel="stylesheet" href="./css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fruits | Fruitables</title>
+  <meta name="description" content="Sweet, juicy and bursting with natural goodness. Seasonal fruits from sun-soaked orchards and vineyards, packed with vitamins and delivered fresh.">
+
+  <!-- Fonts + icons: connect early, load without blocking the page -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+
+  <!-- defer: downloads right away but runs after the page is parsed -->
+  <script src="./js/bootstrap.bundle.min.js" defer></script>
+  <script src="./js/main.js" defer></script>
 </head>
 
 <body>
 
+  <div class="topbar d-none d-lg-block">
+    <div class="container d-flex justify-content-between">
+      <span><i class="ri-truck-line"></i>Free shipping on orders over $300</span>
+      <span class="right"><span><i class="ri-map-pin-line"></i>100 Highland Ave</span><span><i class="ri-mail-line"></i>contact@fruitables.com</span></span>
+    </div>
+  </div>
 
-    <section id="six">
-        <div class="container">
-            <div class="row">
+  <nav class="navbar navbar-expand-lg site-nav" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand brand" href="./index.html">
+        <span class="brand-mark"><i class="ri-leaf-fill"></i></span>
+        <span class="brand-text"><strong>Fruitables</strong><small>Organic Store</small></span>
+      </a>
+      <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="ri-menu-3-line"></i><i class="ri-close-line"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-lg-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./index.html#four"><i class="ri-store-2-line"></i>All Products</a></li>
+              <li><a class="dropdown-item" href="./vegetables.html"><i class="ri-plant-line"></i>Vegetables</a></li>
+              <li><a class="dropdown-item active" href="./fruits.html"><i class="ri-apple-line"></i>Fruits</a></li>
+              <li><a class="dropdown-item" href="./meat.html"><i class="ri-restaurant-2-line"></i>Meat</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="./index.html#five">Deals</a></li>
+          <li class="nav-item"><a class="nav-link" href="./index.html#eight-b">Contact</a></li>
+        </ul>
+        <div class="mt-3 mt-lg-0"><a class="nav-cta" href="./index.html#four">Shop Now <i class="ri-arrow-right-line"></i></a></div>
+      </div>
+    </div>
+  </nav>
 
-                <div class="col-sm-12 col-md-6 six-left">
-                    <h2 class="six-left-head">Fresh Exotic Fruits</h2>
-                    <p class="six-left-para">in Our Store</p>
-                    <button type="button" class="btn btn-success">Buy Now</button>
-                </div>
+  <header class="page-hero">
+    <img class="page-hero-bg" src="./img/hero-fruits.webp" width="1400" height="809" alt="Halved pomegranates and citrus fruits" fetchpriority="high" decoding="async">
+    <div class="container">
+      <ol class="page-crumbs"><li><a href="./index.html">Home</a></li><li>Shop</li><li aria-current="page">Fruits</li></ol>
+      <h1>Fresh Exotic <span>Fruits</span></h1>
+      <p class="lead">Sweet, juicy and bursting with natural goodness. Seasonal fruits from sun-soaked orchards and vineyards, packed with vitamins and delivered fresh.</p>
+      <div class="hero-chips"><span><i class="ri-sun-line"></i>Sun-ripened</span><span><i class="ri-heart-pulse-line"></i>Vitamin rich</span><span><i class="ri-truck-line"></i>Free shipping over $300</span></div>
+    </div>
+  </header>
 
-
-                <div class="col-sm-12 col-md-6">
-                    <div>
-                        <div>
-                            <img src="./img/apple-1.png" alt="" class="six-right-pic">
-                        </div>
-                    </div>
-                </div>
+  <section class="shop-section section-pad">
+    
+    <div class="section-heading">
+      <span class="eyebrow">Sweet & seasonal</span>
+      <h2>Our Fruit <span>Collection</span></h2>
+      <p>Naturally sweet fruits for snacking, baking and healthy breakfasts.</p>
+    </div>
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-sm-6 col-lg-3 product-col product-item">
+          <article class="product-card">
+            <div class="product-media">
+              <img src="./img/grapes-1.webp" width="800" height="533" loading="lazy" decoding="async" alt="A bunch of blue grapes hanging on the vine">
+              <span class="product-tag">Fruit</span>
+              <div class="product-overlay"><i class="ri-leaf-line"></i>Farm fresh &middot; 100% organic</div>
             </div>
-        </div>
-    </section>
-
-
-    <section id="six-b">
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-1 col-md-4">
-                    <div class="card-six">
-                        <div class="six-text-content">
-                            <p> Grapes are small, juicy fruits that come in various colors like green, red, and black. </p>
-                        </div>
-                        <div class="image-content"></div>
-                    </div>
-                </div>
-
-                <div class="col-sm-1 col-md-4">
-                    <div class="card-six">
-                        <div class="six-text-content">
-                            <p> Grapes are small, juicy fruits that come in various colors like green, red, and black. </p>
-                        </div>
-                        <div class="image-content"></div>
-                    </div>
-                </div>
-
-                <div class="col-sm-1 col-md-4">
-                    <div class="card-six">
-                        <div class="six-text-content">
-                            <p> Grapes are small, juicy fruits that come in various colors like green, red, and black. </p>
-                        </div>
-                        <div class="image-content"></div>
-                    </div>
-                </div>
-                
+            <div class="card-body">
+              <h4 class="four-fruit-name">Grapes</h4>
+              <p class="four-para">Plump blue-black grapes picked straight from the vine. Sweet, juicy and rich in antioxidants like resveratrol.</p>
+              <p class="four-price">$6.99 <small>/ kg</small></p>
             </div>
+          </article>
         </div>
-    </section>
+        <div class="col-12 col-sm-6 col-lg-3 product-col product-item">
+          <article class="product-card">
+            <div class="product-media">
+              <img src="./img/raspberries-1.webp" width="800" height="533" loading="lazy" decoding="async" alt="Close-up of ripe raspberries">
+              <span class="product-tag">Fruit</span>
+              <div class="product-overlay"><i class="ri-leaf-line"></i>Farm fresh &middot; 100% organic</div>
+            </div>
+            <div class="card-body">
+              <h4 class="four-fruit-name">Raspberries</h4>
+              <p class="four-para">Ruby-red, tender raspberries bursting with sweet-tart flavour. Low in calories and packed with vitamins and fibre.</p>
+              <p class="four-price">$5.99 <small>/ 250 g</small></p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 product-col product-item">
+          <article class="product-card">
+            <div class="product-media">
+              <img src="./img/banana-3.webp" width="800" height="464" loading="lazy" decoding="async" alt="A bunch of ripe bananas">
+              <span class="product-tag">Fruit</span>
+              <div class="product-overlay"><i class="ri-leaf-line"></i>Farm fresh &middot; 100% organic</div>
+            </div>
+            <div class="card-body">
+              <h4 class="four-fruit-name">Bananas</h4>
+              <p class="four-para">Naturally ripened bananas, creamy and sweet. A great source of potassium for heart health and quick energy.</p>
+              <p class="four-price">$2.60 <small>/ kg</small></p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 product-col product-item">
+          <article class="product-card">
+            <div class="product-media">
+              <img src="./img/anar-1.webp" width="800" height="462" loading="lazy" decoding="async" alt="Halved pomegranates and citrus fruits">
+              <span class="product-tag">Fruit</span>
+              <div class="product-overlay"><i class="ri-leaf-line"></i>Farm fresh &middot; 100% organic</div>
+            </div>
+            <div class="card-body">
+              <h4 class="four-fruit-name">Pomegranate</h4>
+              <p class="four-para">Ruby-red pomegranates full of juicy, sweet-tart seeds, packed with antioxidants like punicalagins and anthocyanins.</p>
+              <p class="four-price">$8.90 <small>/ kg</small></p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 product-col product-item">
+          <article class="product-card">
+            <div class="product-media">
+              <img src="./img/cherry-1.webp" class="contain" width="275" height="228" loading="lazy" decoding="async" alt="Two glossy red cherries joined by their stems">
+              <span class="product-tag">Fruit</span>
+              <div class="product-overlay"><i class="ri-leaf-line"></i>Farm fresh &middot; 100% organic</div>
+            </div>
+            <div class="card-body">
+              <h4 class="four-fruit-name">Sweet Cherries</h4>
+              <p class="four-para">Glossy, deep-red cherries with a sweet, juicy snap. Perfect fresh, in desserts or on top of your morning porridge.</p>
+              <p class="four-price">$9.50 <small>/ kg</small></p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 product-col product-item">
+          <article class="product-card">
+            <div class="product-media">
+              <img src="./img/lemon-1.webp" class="contain" width="305" height="166" loading="lazy" decoding="async" alt="A lemon cut in half">
+              <span class="product-tag">Fruit</span>
+              <div class="product-overlay"><i class="ri-leaf-line"></i>Farm fresh &middot; 100% organic</div>
+            </div>
+            <div class="card-body">
+              <h4 class="four-fruit-name">Juicy Lemons</h4>
+              <p class="four-para">Bright, zesty lemons full of vitamin C. Squeeze them over salads, fish or into fresh homemade lemonade.</p>
+              <p class="four-price">$3.10 <small>/ kg</small></p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 product-col product-item">
+          <article class="product-card">
+            <div class="product-media">
+              <img src="./img/apple-1.webp" class="contain" width="612" height="408" loading="lazy" decoding="async" alt="A bowl of fresh red apples">
+              <span class="product-tag">Fruit</span>
+              <div class="product-overlay"><i class="ri-leaf-line"></i>Farm fresh &middot; 100% organic</div>
+            </div>
+            <div class="card-body">
+              <h4 class="four-fruit-name">Red Apples</h4>
+              <p class="four-para">Crisp, juicy red apples with the perfect sweet-tart balance. A healthy snack for any time of day.</p>
+              <p class="four-price">$4.20 <small>/ kg</small></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <script src="./js/bootstrap.bundle.min.js"></script>
+  <section class="why-section">
+    
+    <div class="section-heading">
+      <span class="eyebrow">Why Fruitables</span>
+      <h2>Why Shop <span>With Us</span></h2>
+      <p>Quality you can see, taste and trust, every single order.</p>
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 product-col">
+          <div class="card feature-card">
+            <div class="card-body">
+              <div class="three-icon"><i class="ri-sun-line"></i></div>
+              <div class="three-text"><h4 class="three-heading">Ripened by the Sun</h4><p class="card-para">Left to ripen naturally on the tree or vine for sweetness you can taste.</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 product-col">
+          <div class="card feature-card">
+            <div class="card-body">
+              <div class="three-icon"><i class="ri-heart-pulse-line"></i></div>
+              <div class="three-text"><h4 class="three-heading">Packed with Nutrients</h4><p class="card-para">Vitamins, fibre and antioxidants in every juicy bite.</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 product-col">
+          <div class="card feature-card">
+            <div class="card-body">
+              <div class="three-icon"><i class="ri-recycle-line"></i></div>
+              <div class="three-text"><h4 class="three-heading">Eco-Friendly Packing</h4><p class="card-para">Minimal, recyclable packaging that protects the fruit and the planet.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad">
+    
+    <div class="section-heading">
+      <span class="eyebrow">Keep exploring</span>
+      <h2>More Fresh <span>Picks</span></h2>
+      <p>Fill your basket with the rest of our organic range.</p>
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <a class="explore-card" href="./vegetables.html">
+            <img src="./img/vege-3.webp" width="800" height="533" loading="lazy" decoding="async" alt="">
+            <div class="explore-body"><h3>Vegetables</h3><p>Crisp, colourful and picked daily.</p><span class="explore-link">Shop Vegetables <i class="ri-arrow-right-line"></i></span></div>
+          </a>
+        </div>
+        <div class="col-md-6">
+          <a class="explore-card" href="./meat.html">
+            <img src="./img/meat-1.webp" width="800" height="467" loading="lazy" decoding="async" alt="">
+            <div class="explore-body"><h3>Meat</h3><p>Premium cuts, hand-trimmed fresh.</p><span class="explore-link">Shop Meat <i class="ri-arrow-right-line"></i></span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="eight-b">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-6 col-lg-4 mb-5 mb-lg-0">
+          <div style="font-size: 23px;"><span class="fw-bold">fruitables </span><span>farmfood</span></div>
+          <p class="eight-text mb-0">ORGANIC STORE</p>
+          <p class="footer-about">We bring farm-fresh organic vegetables, juicy fruits and premium quality meat from trusted local growers
+            straight to your kitchen. Everything is picked at peak freshness and delivered with care, so every meal you
+            cook is healthier and tastier.</p>
+          <div class="footer-contact">
+            <div><i class="ri-map-pin-fill"></i><span class="fw-bold">100 Highland Ave</span></div>
+            <div><i class="ri-mail-line"></i><span>contact@fruitables.com</span></div>
+            <div><i class="ri-global-line"></i><span>www.fruitables.com</span></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mb-5 mb-lg-0">
+          <div class="row">
+            <div class="col-6">
+              <h5 class="footer-title">Quick <span class="fw-bold">Links</span></h5>
+              <ul class="footer-links">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./vegetables.html">Vegetables</a></li>
+                <li><a href="./fruits.html">Fruits</a></li>
+                <li><a href="./meat.html">Meat</a></li>
+                <li><a href="./index.html#five">Deals</a></li>
+              </ul>
+            </div>
+            <div class="col-6">
+              <h5 class="footer-title">Customer <span class="fw-bold">Care</span></h5>
+              <ul class="footer-links">
+                <li>Free shipping over $300</li>
+                <li>30-day money back</li>
+                <li>Secure payment</li>
+                <li>24/7 support</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 eight-images">
+          <h5 class="footer-title">Photo <span class="fw-bold">Instagram</span></h5>
+          <div class="row"><div class="col-4"><img src="./img/last-vege-1.webp" alt="Leeks and carrots at a market" class="img-fluid" width="360" height="240" loading="lazy" decoding="async"></div><div class="col-4"><img src="./img/last-vege-2.webp" alt="Homemade pizza on a wooden board" class="img-fluid" width="360" height="240" loading="lazy" decoding="async"></div><div class="col-4"><img src="./img/last-vege-3.webp" alt="A basket of fresh salad leaves and radishes" class="img-fluid" width="360" height="234" loading="lazy" decoding="async"></div></div>
+          <div class="row mt-4"><div class="col-4"><img src="./img/last-vege-2.webp" alt="Homemade pizza on a wooden board" class="img-fluid" width="360" height="240" loading="lazy" decoding="async"></div><div class="col-4"><img src="./img/last-vege-3.webp" alt="A basket of fresh salad leaves and radishes" class="img-fluid" width="360" height="234" loading="lazy" decoding="async"></div><div class="col-4"><img src="./img/last-vege-1.webp" alt="Leeks and carrots at a market" class="img-fluid" width="360" height="240" loading="lazy" decoding="async"></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Fruitables. All rights reserved.</div>
+  </footer>
+
 </body>
 
 </html>
